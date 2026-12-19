@@ -91,19 +91,19 @@ scoreboard players remove @s mt.vacuum 1
 execute if score @s mt.vacuum matches ..0 run scoreboard players set @s mt.vacuum 0
 
 # 史诗+ 出货判定 -> 重置并进入真空期
-execute if data storage mt:treasure data.tier "epic" run function mt:gacha/pity/reset_high
-execute if data storage mt:treasure data.tier "legendary" run function mt:gacha/pity/reset_high
-execute if data storage mt:treasure data.tier "mythical" run function mt:gacha/pity/reset_high
+execute if data storage mt:treasure data{tier:"epic"} run function mt:gacha/pity/reset_high
+execute if data storage mt:treasure data{tier:"legendary"} run function mt:gacha/pity/reset_high
+execute if data storage mt:treasure data{tier:"mythical"} run function mt:gacha/pity/reset_high
 
 # 未出史诗+ -> 累加
-execute unless data storage mt:treasure data.tier "epic" unless data storage mt:treasure data.tier "legendary" unless data storage mt:treasure data.tier "mythical" run scoreboard players add @s mt.pity_high 1
+execute unless data storage mt:treasure data{tier:"epic"} unless data storage mt:treasure data{tier:"legendary"} unless data storage mt:treasure data{tier:"mythical"} run scoreboard players add @s mt.pity_high 1
 
 # 稀有+ 重置小保底
-execute if data storage mt:treasure data.tier "rare" run scoreboard players set @s mt.pity_low 0
-execute if data storage mt:treasure data.tier "epic" run scoreboard players set @s mt.pity_low 0
-execute if data storage mt:treasure data.tier "legendary" run scoreboard players set @s mt.pity_low 0
-execute if data storage mt:treasure data.tier "mythical" run scoreboard players set @s mt.pity_low 0
-execute unless data storage mt:treasure data.tier "rare" unless data storage mt:treasure data.tier "epic" unless data storage mt:treasure data.tier "legendary" unless data storage mt:treasure data.tier "mythical" run scoreboard players add @s mt.pity_low 1
+execute if data storage mt:treasure data{tier:"rare"} run scoreboard players set @s mt.pity_low 0
+execute if data storage mt:treasure data{tier:"epic"} run scoreboard players set @s mt.pity_low 0
+execute if data storage mt:treasure data{tier:"legendary"} run scoreboard players set @s mt.pity_low 0
+execute if data storage mt:treasure data{tier:"mythical"} run scoreboard players set @s mt.pity_low 0
+execute unless data storage mt:treasure data{tier:"rare"} unless data storage mt:treasure data{tier:"epic"} unless data storage mt:treasure data{tier:"legendary"} unless data storage mt:treasure data{tier:"mythical"} run scoreboard players add @s mt.pity_low 1
 '''
     write_text(WORK / 'data/mt/function/gacha/pity/on_chest.mcfunction', on_chest)
     rep['on_chest'] += 1

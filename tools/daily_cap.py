@@ -107,12 +107,12 @@ function mt:gacha/cap/calc
 execute if score @s mt.day_total_high >= @s mt.cap_high run function mt:gacha/cap/downgrade_one
 
 # 记录降级后的计数 (用最终 tier)
-execute if data storage mt:treasure data.tier "mythical" run scoreboard players add @s mt.day_mythical 1
-execute if data storage mt:treasure data.tier "legendary" run scoreboard players add @s mt.day_legendary 1
-execute if data storage mt:treasure data.tier "epic" run scoreboard players add @s mt.day_epic 1
-execute if data storage mt:treasure data.tier "mythical" run scoreboard players add @s mt.day_total_high 1
-execute if data storage mt:treasure data.tier "legendary" run scoreboard players add @s mt.day_total_high 1
-execute if data storage mt:treasure data.tier "epic" run scoreboard players add @s mt.day_total_high 1
+execute if data storage mt:treasure data{tier:"mythical"} run scoreboard players add @s mt.day_mythical 1
+execute if data storage mt:treasure data{tier:"legendary"} run scoreboard players add @s mt.day_legendary 1
+execute if data storage mt:treasure data{tier:"epic"} run scoreboard players add @s mt.day_epic 1
+execute if data storage mt:treasure data{tier:"mythical"} run scoreboard players add @s mt.day_total_high 1
+execute if data storage mt:treasure data{tier:"legendary"} run scoreboard players add @s mt.day_total_high 1
+execute if data storage mt:treasure data{tier:"epic"} run scoreboard players add @s mt.day_total_high 1
 '''
     write_text(WORK / 'data/mt/function/gacha/cap/check_downgrade.mcfunction', downgrade)
     rep['downgrade'] += 1
@@ -121,9 +121,9 @@ execute if data storage mt:treasure data.tier "epic" run scoreboard players add 
 # 先快照原 tier, 避免链式连降 (否则 mythical 会一路降到 rare)
 data modify storage mt:gacha tmp.tier set from storage mt:treasure data.tier
 
-execute if data storage mt:gacha tmp.tier "mythical" run data modify storage mt:treasure data.tier set value "legendary"
-execute if data storage mt:gacha tmp.tier "legendary" run data modify storage mt:treasure data.tier set value "epic"
-execute if data storage mt:gacha tmp.tier "epic" run data modify storage mt:treasure data.tier set value "rare"
+execute if data storage mt:gacha tmp{tier:"mythical"} run data modify storage mt:treasure data.tier set value "legendary"
+execute if data storage mt:gacha tmp{tier:"legendary"} run data modify storage mt:treasure data.tier set value "epic"
+execute if data storage mt:gacha tmp{tier:"epic"} run data modify storage mt:treasure data.tier set value "rare"
 
 data remove storage mt:gacha tmp.tier
 '''
