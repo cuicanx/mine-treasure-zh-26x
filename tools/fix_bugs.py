@@ -164,6 +164,18 @@ def fix_enchant_names():
             rep['ench_renamed'] += 1
 
 
+# ---------- BUG7: 重复成就 toast ----------
+def fix_duplicate_advancements():
+    """删除上游 display/ 成就树(与用户 display_advancements/treasure_advancements 重复,
+    导致同一事件弹两个'矿山宝藏'进度 toast). 无函数引用, 可安全移除."""
+    import shutil
+    d = WORK / 'data/mt/advancement/display'
+    if d.exists():
+        n = len(list(d.rglob('*.json')))
+        shutil.rmtree(d)
+        rep['dup_adv_removed'] = n
+
+
 # ---------- BUG6: 名称统一 ----------
 def fix_names():
     # [矿山] -> [矿山宝藏]
@@ -181,4 +193,5 @@ if __name__ == '__main__':
     fix_leaderboard()
     fix_enchant_names()
     fix_names()
+    fix_duplicate_advancements()
     print('report:', dict(rep))
