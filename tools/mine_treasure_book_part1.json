@@ -1,0 +1,118 @@
+[
+  [
+    {"text":"════════════════\n","color":"dark_gray"},
+    {"text":"\n  《矿山宝藏》  \n\n","color":"#F6C547","bold":true},
+    {"text":"   玩家入门宝典   \n","color":"#B7B7B7"},
+    {"text":"════════════════\n\n\n","color":"dark_gray"},
+    {"text":"一铲下去，也许是传说。\n","color":"black"},
+    {"text":"愿好运，与你一路同行。","color":"#B7B7B7","italic":true}
+  ],
+  [
+    {"text":"═══ 目录 ═══\n","color":"#F6C547","bold":true},
+    {"text":"（点字即可跳转）\n\n","color":"dark_gray","italic":true},
+    {"text":"① 基础玩法\n","color":"#4DE8FF","underlined":true,"click_event":{"action":"change_page","page":3}},
+    {"text":"② 品质总览\n","color":"#FFD84D","underlined":true,"click_event":{"action":"change_page","page":4}},
+    {"text":"③ 普通与稀有\n","color":"#B7B7B7","underlined":true,"click_event":{"action":"change_page","page":5}},
+    {"text":"④ 史诗与传说\n","color":"#FF5CE0","underlined":true,"click_event":{"action":"change_page","page":6}},
+    {"text":"⑤ 神话宝藏\n","color":"#FF4D4D","underlined":true,"click_event":{"action":"change_page","page":7}},
+    {"text":"⑥ 产出因素\n","color":"#4DE8FF","underlined":true,"click_event":{"action":"change_page","page":8}},
+    {"text":"⑦ 拾取与打开\n","color":"#FFD84D","underlined":true,"click_event":{"action":"change_page","page":9}},
+    {"text":"⑧ 群系导览","color":"#B7B7B7","underlined":true,"click_event":{"action":"change_page","page":10}}
+  ],
+  [
+    {"text":"═══ 欢迎来到矿山 ═══\n\n","color":"#F6C547","bold":true},
+    {"text":"这是一本写给探险家的书。\n","color":"black"},
+    {"text":"一切故事，都从一次挖矿开始。\n\n","color":"black"},
+    {"text":"拿起镐子，向地下深处进发。\n","color":"black"},
+    {"text":"挖开石头、矿石与泥土时，\n","color":"black"},
+    {"text":"你或许会听见清脆的开启声——\n","color":"black"},
+    {"text":"那是一只宝箱，正静静等着你。\n\n","color":"black"},
+    {"text":"无需复杂准备，只要肯挖，\n","color":"black"},
+    {"text":"宝藏，自会与你相遇。\n\n","color":"#F6C547"},
+    {"text":"提示：走得越深，惊喜越多。","color":"dark_gray","italic":true}
+  ],
+  [
+    {"text":"═══ 宝藏的五个等级 ═══\n","color":"#F6C547","bold":true},
+    {"text":"普通·稀有·史诗·传说·神话\n\n","color":"#B7B7B7"},
+    {"text":"普通　朴实无华，却最常相见\n","color":"#B7B7B7"},
+    {"text":"稀有　泛着蓝光，眼前一亮\n","color":"#4DE8FF"},
+    {"text":"史诗　紫光流转，难得珍品\n","color":"#FF5CE0"},
+    {"text":"传说　金光闪耀，令人羡慕\n","color":"#FFD84D"},
+    {"text":"神话　赤红如火，传闻至宝\n\n","color":"#FF4D4D"},
+    {"text":"越往后越罕见，也越珍贵。\n","color":"black"},
+    {"text":"认准颜色，你就认出了它的身份。\n","color":"black"},
+    {"text":"每一档，都有它独特的光芒。","color":"dark_gray","italic":true}
+  ],
+  [
+    {"text":"═══ 普通 · 稀有 ═══\n\n","color":"#F6C547","bold":true},
+    {"text":"【普通宝藏】\n","color":"#B7B7B7","bold":true},
+    {"text":"银灰的光，是最初的相遇。\n","color":"black"},
+    {"text":"常见物资、基础装备都藏于此，\n","color":"black"},
+    {"text":"是萌新路上可靠的朋友。\n\n","color":"black"},
+    {"text":"【稀有宝藏】\n","color":"#4DE8FF","bold":true},
+    {"text":"淡蓝微光，在矿道里闪烁。\n","color":"black"},
+    {"text":"这里有更好的工具与材料，\n","color":"black"},
+    {"text":"偶尔，还藏着一点小惊喜。\n\n","color":"black"},
+    {"text":"多挖几铲，好东西总会来。","color":"dark_gray","italic":true}
+  ],
+  [
+    {"text":"═══ 史诗 · 传说 ═══\n\n","color":"#F6C547","bold":true},
+    {"text":"【史诗宝藏】\n","color":"#FF5CE0","bold":true},
+    {"text":"紫色的光芒一出现，\n","color":"black"},
+    {"text":"整条矿道仿佛都亮了起来。\n","color":"black"},
+    {"text":"强力装备与珍藏在此沉睡。\n\n","color":"black"},
+    {"text":"【传说宝藏】\n","color":"#FFD84D","bold":true},
+    {"text":"金色宝箱，是好运的证明。\n","color":"black"},
+    {"text":"其中的珍品往往独当一面，\n","color":"black"},
+    {"text":"让冒险从此大不一样。\n\n","color":"black"},
+    {"text":"慢下来，好好看看你的收获。","color":"dark_gray","italic":true}
+  ],
+  [
+    {"text":"═══ 神话宝藏 ═══\n\n","color":"#F6C547","bold":true},
+    {"text":"赤红的光，只为极少数人点亮。\n","color":"#FF4D4D"},
+    {"text":"这是矿山最深处的秘密，\n","color":"black"},
+    {"text":"是旅人口中流传的传奇。\n\n","color":"black"},
+    {"text":"每一件神话珍藏都独一无二。\n","color":"black"},
+    {"text":"它不只是装备，更像一段故事。\n","color":"black"},
+    {"text":"若你有幸相遇，请一定珍惜。\n","color":"black"},
+    {"text":"把它留作纪念，讲给朋友听。\n\n","color":"black"},
+    {"text":"神话可遇不可求，耐心是钥匙。","color":"dark_gray","italic":true}
+  ],
+  [
+    {"text":"═══ 让宝藏更常出现 ═══\n\n","color":"#F6C547","bold":true},
+    {"text":"● 挖得越多，机会越多。\n","color":"#4DE8FF"},
+    {"text":"　每一次挥镐，都是新的可能。\n","color":"black"},
+    {"text":"● 不同的地方，藏着不同宝物。\n","color":"#4DE8FF"},
+    {"text":"　群系会决定宝藏的风格。\n","color":"black"},
+    {"text":"● 挖的方块不同，收获也不同。\n","color":"#4DE8FF"},
+    {"text":"　多试试各类方块与矿层。\n","color":"black"},
+    {"text":"● 带着护符，为探索添一份力。\n","color":"#4DE8FF"},
+    {"text":"　它会在关键时刻帮上忙。\n\n","color":"black"},
+    {"text":"探索越广，惊喜越多。","color":"dark_gray","italic":true}
+  ],
+  [
+    {"text":"═══ 拾取与打开 ═══\n\n","color":"#F6C547","bold":true},
+    {"text":"遇见宝箱后，先别急着走开。\n\n","color":"black"},
+    {"text":"走近它，轻轻打开，\n","color":"black"},
+    {"text":"里面的东西就会归你所有。\n","color":"black"},
+    {"text":"装不下的物品会留在原地，\n","color":"black"},
+    {"text":"所以记得留些背包空间。\n\n","color":"black"},
+    {"text":"有些宝箱藏得很深，\n","color":"black"},
+    {"text":"需要你细心寻找、耐心挖掘。\n","color":"black"},
+    {"text":"打开的宝箱不会立刻消失，\n","color":"black"},
+    {"text":"慢慢整理也不迟。\n\n","color":"black"},
+    {"text":"空着背包，才能满载而归。","color":"dark_gray","italic":true}
+  ],
+  [
+    {"text":"═══ 群系宝藏导览 ═══\n\n","color":"#F6C547","bold":true},
+    {"text":"主世界　山川与洞穴之间，\n","color":"#4DE8FF"},
+    {"text":"　　　　基础物资的宝库。\n","color":"black"},
+    {"text":"下界　　炽热的岩层深处，\n","color":"#FF4D4D"},
+    {"text":"　　　　藏着耐火的珍品。\n","color":"black"},
+    {"text":"末地　　神秘的浮空之岛，\n","color":"#FF5CE0"},
+    {"text":"　　　　有最奇特的收获。\n","color":"black"},
+    {"text":"洞穴　　深入地底的迷宫，\n","color":"#FFD84D"},
+    {"text":"　　　　宝藏随岩层而变。\n\n","color":"black"},
+    {"text":"走遍四方，收藏才会完整。","color":"dark_gray","italic":true}
+  ]
+]
