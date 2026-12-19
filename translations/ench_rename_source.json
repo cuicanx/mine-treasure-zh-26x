@@ -1,0 +1,232 @@
+{
+  "basalt_boots": {
+    "fork_name": "坚如磐石",
+    "en_name": "Rock Hard",
+    "effects": ""
+  },
+  "boomproof_cap": {
+    "fork_name": "防爆护盾",
+    "en_name": "Boomproof",
+    "effects": ""
+  },
+  "dark_forest_chestplate": {
+    "fork_name": "斧系精通",
+    "en_name": "Axe Mastery",
+    "effects": ""
+  },
+  "deep_dark_leggings": {
+    "fork_name": "潜行强化",
+    "en_name": "Stealth Prowess",
+    "effects": ""
+  },
+  "desert_chestplate": {
+    "fork_name": "绝境之力",
+    "en_name": "Last Stand",
+    "effects": ""
+  },
+  "dripstone_helmet": {
+    "fork_name": "滴水穿石",
+    "en_name": "Fast Drip",
+    "effects": ""
+  },
+  "experient_trousers": {
+    "fork_name": "经验吸取",
+    "en_name": "A Walking Experience",
+    "effects": ""
+  },
+  "flower_helmet": {
+    "fork_name": "繁花之礼",
+    "en_name": "Flower Gift",
+    "effects": ""
+  },
+  "ice_shoes": {
+    "fork_name": "寒冰光环",
+    "en_name": "Cold Aura",
+    "effects": ""
+  },
+  "indestructia": {
+    "fork_name": "动能免疫",
+    "en_name": "Kinetic Energy Immunity",
+    "effects": ""
+  },
+  "lush_leggings": {
+    "fork_name": "致命荆棘",
+    "en_name": "Deadly Thorns",
+    "effects": ""
+  },
+  "mushroom_boots": {
+    "fork_name": "菌丝弹力",
+    "en_name": "Hard Outside, Soft Inside",
+    "effects": ""
+  },
+  "nether_leggings": {
+    "fork_name": "抗性免疫",
+    "en_name": "Anti-Resistance Resistance",
+    "effects": ""
+  },
+  "ocean_chestplate": {
+    "fork_name": "海洋祝福",
+    "en_name": "Ocean Blessing",
+    "effects": ""
+  },
+  "soul_valley_helmet": {
+    "fork_name": "灵魂庇护",
+    "en_name": "Encap-souled",
+    "effects": ""
+  },
+  "swamp_chestplate": {
+    "fork_name": "沼泽韧性",
+    "en_name": "Lose Garbage",
+    "effects": ""
+  },
+  "taiga_pants": {
+    "fork_name": "饱食恢复",
+    "en_name": "Restore Hunger",
+    "effects": ""
+  },
+  "warped_helmet": {
+    "fork_name": "扭曲减速",
+    "en_name": "Warped Slowdown",
+    "effects": ""
+  },
+  "wind_chestplate": {
+    "fork_name": "风力充能",
+    "en_name": "Wind Charged?",
+    "effects": ""
+  },
+  "floor_is_spikes": {
+    "fork_name": "",
+    "en_name": "",
+    "effects": ""
+  },
+  "giga_bore": {
+    "fork_name": "",
+    "en_name": "",
+    "effects": ""
+  },
+  "grenade": {
+    "fork_name": "2秒窗口期",
+    "en_name": "2 SECOND WINDOW",
+    "effects": ""
+  },
+  "healing_flower": {
+    "fork_name": "",
+    "en_name": "",
+    "effects": ""
+  },
+  "kinetic_blast": {
+    "fork_name": "",
+    "en_name": "",
+    "effects": ""
+  },
+  "kinetic_bomb": {
+    "fork_name": "高度压缩",
+    "en_name": "HIGHLY PRESSURIZED",
+    "effects": ""
+  },
+  "necromancy": {
+    "fork_name": "",
+    "en_name": "",
+    "effects": ""
+  },
+  "sense_of_urgency": {
+    "fork_name": "",
+    "en_name": "",
+    "effects": ""
+  },
+  "fast": {
+    "fork_name": "",
+    "en_name": "",
+    "effects": ""
+  },
+  "hypersonic": {
+    "fork_name": "",
+    "en_name": "",
+    "effects": ""
+  },
+  "sloth": {
+    "fork_name": "",
+    "en_name": "",
+    "effects": ""
+  },
+  "slow": {
+    "fork_name": "",
+    "en_name": "",
+    "effects": ""
+  },
+  "standard": {
+    "fork_name": "",
+    "en_name": "",
+    "effects": ""
+  },
+  "assassin_blade": {
+    "fork_name": "先手突袭",
+    "en_name": "Early Strikes",
+    "effects": ""
+  },
+  "barbaric_axe": {
+    "fork_name": "野蛮之力！",
+    "en_name": "BARBARIC!",
+    "effects": ""
+  },
+  "drylands_piercer": {
+    "fork_name": "沙漠制裁",
+    "en_name": "Sheriff's Honour",
+    "effects": ""
+  },
+  "hurricane_sword": {
+    "fork_name": "飓风之刃",
+    "en_name": "Gusty Garden",
+    "effects": ""
+  },
+  "ice_sword": {
+    "fork_name": "冰霜之尖",
+    "en_name": "Icy Tip",
+    "effects": ""
+  },
+  "oceanic_spear": {
+    "fork_name": "海洋之力",
+    "en_name": "Oceanic Triumph",
+    "effects": ""
+  },
+  "rift_axe": {
+    "fork_name": "灵魂撕裂者",
+    "en_name": "Soul Tearer",
+    "effects": ""
+  },
+  "rumble_axe": {
+    "fork_name": "轰鸣翻滚",
+    "en_name": "Rumble Tumble",
+    "effects": ""
+  },
+  "sharpened_sword": {
+    "fork_name": "残血斩杀",
+    "en_name": "Half Life 3",
+    "effects": ""
+  },
+  "soul_scythe": {
+    "fork_name": "生命汲取",
+    "en_name": "Life Steal",
+    "effects": ""
+  },
+  "stray_bow": {
+    "fork_name": "强制减速",
+    "en_name": "Gotta Go Slow",
+    "effects": ""
+  },
+  "warden_killer": {
+    "fork_name": "监守者杀手！",
+    "en_name": "DEATH TO THE WARDEN!",
+    "effects": ""
+  },
+  "warped_bow": {
+    "fork_name": "扭曲传送...",
+    "en_name": "Warping...",
+    "effects": ""
+  },
+  "wither_sword": {
+    "fork_name": "凋零之刃",
+    "en_name": "Wither",
+    "effects": ""
+  }
+}
